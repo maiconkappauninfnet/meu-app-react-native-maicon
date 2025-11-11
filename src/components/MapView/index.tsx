@@ -92,7 +92,7 @@ export default function Map({
     }, 300);
   }, [markers]);
 
-  // estilos dinâmicos
+ 
   const containerStyle: ViewStyle = isLandscape
     ? styles.containerLandscape
     : styles.containerPortrait;
@@ -146,7 +146,7 @@ const styles = StyleSheet.create({
   containerLandscape: {
     flex: 1,
     width: "100%",
-    height: "100%", // ocupa a tela inteira no modo horizontal
+    height: "100%", 
   },
   containerPortrait: {
     width: "100%",

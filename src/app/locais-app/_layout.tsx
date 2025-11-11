@@ -8,7 +8,6 @@ export default function RootLayout() {
   const { theme, themeStyle, toggleTheme } = useTheme();
   const isDark = theme === "dark";
 
-  // 🌗 Botão do cabeçalho para trocar tema
   const HeaderRight = useCallback(() => (
     <View
       style={{

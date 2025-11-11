@@ -152,7 +152,7 @@ export default function CreateLocal() {
             },
           ]}
         >
-          {/* 🗺️ MAPA */}
+          
           <View
             style={[
               styles.mapContainer,
@@ -171,7 +171,7 @@ export default function CreateLocal() {
             )}
           </View>
 
-          {/* 📋 FORMULÁRIO */}
+          
           <View style={[styles.formContainer, isLandscape && { flex: 1 }]}>
             <ScrollView
               showsVerticalScrollIndicator={false}

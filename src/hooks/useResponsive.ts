@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 import { useWindowDimensions, Platform } from "react-native";
 import * as ScreenOrientation from "expo-screen-orientation";
 
-// Escalas automáticas (pode ajustar se quiser)
-const guidelineBaseWidth = 375;  // iPhone X width base
-const guidelineBaseHeight = 812; // iPhone X height base
+
+const guidelineBaseWidth = 375;  
+const guidelineBaseHeight = 812; 
 
 export function useResponsive() {
   const { width, height } = useWindowDimensions();
@@ -12,7 +12,7 @@ export function useResponsive() {
     width < height ? "portrait" : "landscape"
   );
 
-  // Detectar rotação
+ 
   useEffect(() => {
     const sub = ScreenOrientation.addOrientationChangeListener((evt) => {
       const o = evt.orientationInfo.orientation;
@@ -31,7 +31,7 @@ export function useResponsive() {
 
   const isTablet = Math.min(width, height) >= 768;
 
-  // Funções para escala de tamanho/fonte
+  
   const scale = (size: number) => (width / guidelineBaseWidth) * size;
   const verticalScale = (size: number) => (height / guidelineBaseHeight) * size;
   const moderateScale = (size: number, factor = 0.5) =>

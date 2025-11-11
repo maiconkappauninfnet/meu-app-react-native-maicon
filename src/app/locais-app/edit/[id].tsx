@@ -24,7 +24,7 @@ import {
 } from 'react-native';
 import { LatLng } from 'react-native-maps';
 import DateTimePicker from '@react-native-community/datetimepicker';
-import { useResponsive } from '@/hooks/useResponsive'; // 👈 importa o hook
+import { useResponsive } from '@/hooks/useResponsive'; 
 
 type MarkerUI = {
   coordinator: LatLng;
@@ -42,7 +42,7 @@ export default function EditScreen() {
   const router = useRouter();
   const { id } = useLocalSearchParams<{ id: string }>();
   const { theme, themeStyle } = useTheme();
-  const { isLandscape } = useResponsive(); // 👈 detecta orientação
+  const { isLandscape } = useResponsive();
 
   const [form, setForm] = useState<FormState>({
     nome: '',
@@ -213,7 +213,7 @@ export default function EditScreen() {
             },
           ]}
         >
-          {/* 🗺️ MAPA */}
+          
           <View
             style={[
               styles.mapWrapper,
@@ -240,7 +240,7 @@ export default function EditScreen() {
             />
           </View>
 
-          {/* 📋 FORMULÁRIO */}
+          
           <KeyboardAvoidingView
             behavior={Platform.OS === 'ios' ? 'padding' : undefined}
             style={[styles.formContainer, isLandscape && { flex: 1 }]}

@@ -18,13 +18,13 @@ import {
     ActivityIndicator,
     ScrollView,
 } from 'react-native';
-import { useResponsive } from '@/hooks/useResponsive'; // <-- importa seu hook
+import { useResponsive } from '@/hooks/useResponsive'; 
 
 export default function ViewLocalScreen() {
     const router = useRouter();
     const { theme, themeStyle } = useTheme();
     const { id } = useLocalSearchParams<{ id: string }>();
-    const { isLandscape } = useResponsive(); // <-- usa o hook aqui
+    const { isLandscape } = useResponsive(); 
 
     const [local, setLocal] = useState<LocalVisitado | null>(null);
     const [loading, setLoading] = useState(true);
@@ -125,7 +125,7 @@ export default function ViewLocalScreen() {
                             style={[
                                 styles.mapContainer,
                                 isLandscape
-                                    ? { flex: 1 } // ocupa toda a altura e divide a tela
+                                    ? { flex: 1 } 
                                     : { height: 250, marginTop: 20 },
                             ]}
                         >
@@ -251,6 +251,6 @@ const styles = StyleSheet.create({
     mapContainer: {
         borderRadius: 12,
         overflow: 'hidden',
-        flex: 1, // importante para paisagem
+        flex: 1, 
     },
 });

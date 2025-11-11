@@ -35,7 +35,6 @@ export default function Home() {
     const { theme, themeStyle } = useTheme();
     const isDark = theme === "dark";
 
-    // 🔍 Filtra locais pelo nome ou comentário
     const locaisFiltrados = useMemo(() => {
         if (!searchText) return locais;
         const searchLower = searchText.toLowerCase();
@@ -99,7 +98,7 @@ export default function Home() {
                     />
                 ) : (
                     <View style={{ flex: 1, width: "100%" }}>
-                        {/* 🔍 Campo de busca */}
+                        
                         <View style={styles.searchContainer}>
                             <InputSearch
                                 onChange={handleChangeSearchInput}
@@ -109,7 +108,6 @@ export default function Home() {
                             />
                         </View>
 
-                        {/* 📍 Conteúdo principal (lista + mapa) */}
                         <View
                             style={[
                                 {
@@ -122,7 +120,7 @@ export default function Home() {
                         >
                             {isLandscape ? (
                                 <>
-                                    {/* 🗺️ Mapa ocupa toda a largura e altura */}
+                                    
                                     <View
                                         style={[
                                             styles.mapContainer,
@@ -148,7 +146,7 @@ export default function Home() {
                                         />
                                     </View>
 
-                                    {/* 📋 Lista de locais (ao lado) */}
+                                    
                                     <View
                                         style={[
                                             styles.listContainer,
@@ -184,7 +182,7 @@ export default function Home() {
                                 </>
                             ) : (
                                 <>
-                                    {/* 🗺️ Mapa em cima no retrato */}
+                                    
                                     <View style={styles.mapContainer}>
                                         <Map
                                             markers={locaisFiltrados
@@ -200,7 +198,7 @@ export default function Home() {
                                         />
                                     </View>
 
-                                    {/* 📋 Lista abaixo */}
+                                    
                                     <View style={styles.listContainer}>
                                         {locaisFiltrados.length === 0 ? (
                                             <Text
